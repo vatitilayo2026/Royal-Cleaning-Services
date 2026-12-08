@@ -1,0 +1,6 @@
+{
+  "name": "CleanRoyal - Professional Cleaning Services",
+  "description": "Clean, modern cleaning services platform for residential and commercial bookings, payment tracking, admin operations, and Google Sheets operational reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

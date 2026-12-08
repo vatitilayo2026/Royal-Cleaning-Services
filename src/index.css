@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-display {
+    font-family: "Georgia", Cambria, "Times New Roman", Times, serif;
+  }
+  .font-serif {
+    font-family: "Georgia", Cambria, "Times New Roman", Times, serif;
+  }
+  .font-accent {
+    font-family: "Georgia", Cambria, serif;
+    font-style: italic;
+  }
+  .font-sans, .font-source {
+    font-family: "Source Sans Pro", "Source Sans 3", "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  .font-roboto {
+    font-family: "Roboto", "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  /* Modern, sophisticated architectural background canvas */
+  .bg-modern-canvas {
+    background-color: #F4F3EE;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(255, 213, 0, 0.12), transparent 70%),
+      radial-gradient(ellipse 60% 40% at 100% 30%, rgba(28, 30, 34, 0.035), transparent 65%),
+      radial-gradient(rgba(28, 30, 34, 0.055) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 26px 26px;
+    background-attachment: fixed;
+  }
+
+  /* Sophisticated charcoal architectural surface for dark hero/CTA panels */
+  .bg-charcoal-architectural {
+    background-color: #1C1E22;
+    background-image:
+      radial-gradient(ellipse 70% 60% at 85% 0%, rgba(255, 213, 0, 0.16), transparent 65%),
+      radial-gradient(ellipse 55% 50% at 10% 100%, rgba(255, 213, 0, 0.08), transparent 65%),
+      linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+  }
+}
+
+:root {
+  --charcoal-950: #111215;
+  --charcoal-900: #1C1E22;
+  --charcoal-800: #2A2D33;
+  --charcoal-700: #3A3E46;
+  --gold-700: #7A6600;
+  --gold-600: #E6BD00;
+  --gold-500: #F2C900;
+  --gold-400: #FFD500;
+  --gold-200: #F5D949;
+  --gold-100: #FFF4B2;
+  --gold-50: #FEFCE8;
+}
